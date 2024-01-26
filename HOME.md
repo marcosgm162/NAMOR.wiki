@@ -14,6 +14,8 @@ Our group is specicialized in employing theoretical methods and computational si
 
 - 2D materials and topological materials
 
+- Semiconductors
+
 - Defects
 
 - Energy storage and conversion 
