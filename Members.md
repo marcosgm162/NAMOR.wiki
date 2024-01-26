@@ -9,7 +9,7 @@ Rodrigo B. Capaz ([scholar](https://scholar.google.com.br/citations?user=2HZbMZs
 ## 
 **Post-Docs**
 
-Graziâni Candiotto
+Graziâni Candiotto ([scholar](https://scholar.google.com/citations?user=tCX0BbkAAAAJ&hl=pt-BR&oi=ao)) ([CV Lattes](http://lattes.cnpq.br/4362978184352541))
 
 ## 
 **PhD Students**
