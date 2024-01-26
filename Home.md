@@ -22,6 +22,6 @@ Our group is specicialized in employing theoretical methods and computational si
 
 - Surfaces and interfaces
 
-In this wiki you will find about our work, including recent publications, thesis and dissertations and useful scripts. This page will also contain relevant information to our members, such as job scripts and technical details for the supercomputers we use.
+In this wiki you will find about our work, including recent publications, thesis and dissertations and useful information. This page will also contain relevant information to our members, such as job scripts and technical details for the supercomputers we use.
 
 **Page under construction**
