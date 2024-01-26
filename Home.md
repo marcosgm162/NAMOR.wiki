@@ -1,4 +1,4 @@
-Welcome to the NAMOR - Nanoscience Modeling in Rio - wiki!
+Welcome to the **NAMOR - Nanoscience Modeling in Rio** - wiki!
 
 We are a research group on theoretical and computational condensed matter physics from the Physics Institute of Universidade Federal do Rio de Janeiro (UFRJ). The group is lead by the professors:
 
@@ -9,6 +9,8 @@ Marcos G. Menezes ([scholar](https://scholar.google.com.br/citations?user=t38NLL
 Rodrigo B. Capaz ([scholar](https://scholar.google.com.br/citations?user=2HZbMZsAAAAJ&hl=pt-BR)) ([CV Lattes](http://lattes.cnpq.br/2713375538068664))
 
 Our group is specicialized in employing theoretical methods and computational simulations to study the physical properties of nanomaterials. Our research includes:
+
+- Materials Science
 
 - 2D materials and topological materials
 
