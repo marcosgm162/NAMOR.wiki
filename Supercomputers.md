@@ -1,6 +1,8 @@
 # Santos Dummont (SDumont)
 
-Host: login.sdumont.lncc.br
+**Nome do projeto:** Simulação computacional de nanoestruturas por meio de cálculos de primeiros princípios (SimNano) \
+**Coordenador:** Marcos Menezes \
+**Host:** [login.sdumont.lncc.br](login.sdumont.lncc.br)
 
 [Manual do usuário](https://sdumont.lncc.br/support_manual.php?pg=support#) \
 [VPN Instalacao LINUX](https://github.com/marcosgm162/NAMOR/files/14074202/VPN.Instalacao.LINUX.SD.-.CSRDOC.pdf) \
