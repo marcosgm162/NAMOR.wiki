@@ -18,7 +18,7 @@ Graziâni Candiotto ([scholar](https://scholar.google.com/citations?user=tCX0Bbk
 
 Fernanda Ribeiro
 
-Leonardo Galvão
+Leonardo Galvão Gonçalves César
 
 ## 
 # **Masters Students**
