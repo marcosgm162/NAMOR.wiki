@@ -6,7 +6,7 @@
 
 ### Density Functional Perturbation Theory (DFPT)
 
-* [Stefano Baroni, Stefano de Gironcoli, Andrea Dal Corso, and Paolo Giannozzi, RMP **73**, 2001, 515](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.73.515)
+* [Stefano Baroni, Stefano de Gironcoli, Andrea Dal Corso, and Paolo Giannozzi, 2001](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.73.515)
 
 ### Important papers on Many-Body Perturbation Theory (MBPT) and the GW/BSE method
 
