@@ -21,4 +21,4 @@ Leonardo Galvão Gonçalves César ([CV Lattes](http://lattes.cnpq.br/1393440516
 
 # **Masters Students**
 
-Rubens
+Rubens Quirino de Moraes Filho
