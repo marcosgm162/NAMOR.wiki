@@ -62,6 +62,44 @@ rm ./*.wfc*
 
 # Dirac
 
+**Coordenador:** Marcos Menezes \
+**Host:** 146.164.36.47
+
+[Manual do usuário](https://github.com/marcosgm162/NAMOR/files/14112592/dirac_user_guide.pdf)
+
+**Dúvidas e solicitações:** amartins@colaborador.inmetro.gov.br
+
+**Exemplo de jobscript para filas regulares**
+
+```bash
+#!/bin/bash
+#SBATCH --partition=normal           # Fila a ser usada
+#SBATCH --nodes=1                    # Número de nós
+#SBATCH --ntasks-per-node=64         # Número de tarefas por nó
+#SBATCH --time=06:00:00              # Altera o tempo limite (walltime, default = valor maximo da fila)
+#SBATCH --job-name=system-DFT        # Nome do job
+#SBATCH --error=job.%j.err           # Arquivos de output e erro
+#SBATCH --output=job.%j.out
+
+# Data e hora de inicio
+echo -e "\n## Job iniciado em $(date +'%d-%m-%Y as %T') #####################\n"
+
+# Informacoes do job impressos no arquivo de saida.
+echo -e "\n## Node de execucao do job: $(hostname -s) \n"
+
+# Modulos
+module load quantum-espresso-6.7-gcc-9.3.0-ej2bsbd
+
+# Caminhos para software
+PW=pw.x
+
+# Execucao do software
+mpirun $PW < QE.in > QE.out
+
+# Data e horario de termino
+echo -e "\n## Job finalizado em $(date +'%d-%m-%Y as %T') ###################"
+```
+
 
 ***
 
