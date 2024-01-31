@@ -4,7 +4,7 @@
 
 * [Ab initio study of donors in the AlAs(110) surface](https://github.com/marcosgm162/NAMOR/files/14113368/Tese_Versao_Final_Adriana_Pena.pdf) - Adriana Lizeth Vela Pena (2020)
 
-* [Tese-Amintor-Dusko.pdf](https://github.com/marcosgm162/NAMOR/files/14113385/Tese-Amintor-Dusko.pdf) - Amintor Dusko (2017)
+* [Fios monoatômicos de doadores em Si](https://github.com/marcosgm162/NAMOR/files/14113385/Tese-Amintor-Dusko.pdf) - Amintor Dusko (2017)
 
 * [Electronic and Structural Properties of Graphene](https://github.com/marcosgm162/NAMOR/files/14074262/Tese.de.Doutorado.-.Marcos.Menezes.pdf) - Marcos Gonçalves de Menezes (2013)
 
