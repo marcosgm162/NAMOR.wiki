@@ -106,3 +106,12 @@ echo -e "\n## Job finalizado em $(date +'%d-%m-%Y as %T') ###################"
 
 # Lobo Carneiro (LoboC)
 
+**Coordenador:** Rodrigo Capaz \
+**Host:** loboc.nacad.ufrj.br \
+**Porta:** 2022
+
+[Manual do usuário](https://portal.nacad.ufrj.br/online/ug/index.html)
+
+**Dúvidas e solicitações:** [portal.nacad.ufrj.br](portal.nacad.ufrj.br) (faça o login e acesse Perfil > Suporte)
+
+**Exemplo de jobscript**
