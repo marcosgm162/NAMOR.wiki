@@ -91,7 +91,7 @@ echo -e "\n## Node de execucao do job: $(hostname -s) \n"
 module load quantum-espresso-6.7-gcc-9.3.0-ej2bsbd
 
 # Caminhos para software
-PW=pw.x
+PW="pw.x"
 
 # Execucao do software
 mpirun $PW < QE.in > QE.out
@@ -115,3 +115,31 @@ echo -e "\n## Job finalizado em $(date +'%d-%m-%Y as %T') ###################"
 **Dúvidas e solicitações:** [portal.nacad.ufrj.br](https://portal.nacad.ufrj.br/) (faça o login e acesse Perfil > Suporte)
 
 **Exemplo de jobscript**
+
+```bash
+#!/bin/bash
+#PBS -l select=2:ncpus=48:mpiprocs=48     # Número de nós / Número de cpus por nó / Número de processos mpi por nó
+#PBS -l walltime=06:00:00                 # Altera o tempo limite
+#PBS -j oe                                # Junta arquivos de output e erro
+#PBS -V
+#PBS -N system-DFT                        # Nome do job
+
+# Comando MPI e localização do software
+MPIRUN="mpirun"
+ESPRESSO_BIN="/home/users/marcosgm/qe-6.0-no-scalapack/bin"     # Compilação própria do Quantum Espresso
+
+# Caminho para o executável
+PW="$ESPRESSO_BIN/pw.x"
+
+# Carregar módulos
+module load intel/2018.3
+module load mvapich-intel/2.2
+
+# Diretório de cálculo
+cd $PBS_O_WORKDIR
+
+# Executar cálculo
+$MPIRUN $PW < QE.in > QE.out
+rm ./*.wfc*
+
+```
