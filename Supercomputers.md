@@ -112,6 +112,6 @@ echo -e "\n## Job finalizado em $(date +'%d-%m-%Y as %T') ###################"
 
 [Manual do usuário](https://portal.nacad.ufrj.br/online/ug/index.html)
 
-**Dúvidas e solicitações:** [portal.nacad.ufrj.br](portal.nacad.ufrj.br) (faça o login e acesse Perfil > Suporte)
+**Dúvidas e solicitações:** [portal.nacad.ufrj.br](www.portal.nacad.ufrj.br) (faça o login e acesse Perfil > Suporte)
 
 **Exemplo de jobscript**
