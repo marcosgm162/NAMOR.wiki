@@ -1,4 +1,4 @@
-###  Seminal papers on Density Functional Theory (DFT)
+###  Density Functional Theory (DFT)
 
 * [Hohenberg-Kohn theorems, 1964](https://journals.aps.org/pr/abstract/10.1103/PhysRev.136.B864)
 * [Kohn-Sham formalism, 1965](https://journals.aps.org/pr/abstract/10.1103/PhysRev.140.A1133)
@@ -8,7 +8,7 @@
 
 * [Stefano Baroni, Stefano de Gironcoli, Andrea Dal Corso, and Paolo Giannozzi, 2001](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.73.515)
 
-### Important papers on Many-Body Perturbation Theory (MBPT) and the GW/BSE method
+### Many-Body Perturbation Theory (MBPT) and the GW/BSE method
 
 * [Hedin and Lundqvist, 1969](https://www.sciencedirect.com/science/article/abs/pii/S0081194708606153)
 
