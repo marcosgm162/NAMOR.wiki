@@ -23,6 +23,8 @@
 
 * [Simulação Pelo Método De Monte Carlo Cinético Dos Estágios Iniciais Do Crescimento De Filmes Finos Metálicos](https://github.com/marcosgm162/NAMOR/files/14113458/Dissertacao-Yasmin.pdf) - Yasmin Watanabe de Moura (2017)
 
+* [Influence of van-der-Waals corrections on multilayer graphene/graphite systems in Density Functional Theory](https://www.researchgate.net/publication/336985932_Influence_of_van_der_Waals_corrections_on_multi_layer_graphenegraphite_systems_in_Density_Functional_Theory) - Rafael Rodrigues del Grande (2017)
+
 * [Electronic Structure Calculation of Twisted Multilayer Graphene](https://github.com/marcosgm162/NAMOR/files/14113271/AdrianaPena_Pr.pdf) - Adriana Lizeth Vela Pena (2015)
 
 * [Localização de Estados de Interface em Heteroestruturas Si/Barreira: Propriedades e Implicações Fı́sicas](https://github.com/marcosgm162/NAMOR/files/14113299/Amintor-Dusko-1.pdf) - Amintor Dusko (2013)
