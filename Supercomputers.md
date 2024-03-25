@@ -11,6 +11,8 @@
 
 **Dúvidas e solicitações:** helpdesk-sdumont@lncc.br
 
+**Ver filas:** sacctmgr show User nome_do_usuario --associations
+
 **Exemplo de jobscript para filas regulares**
 
 ```bash
