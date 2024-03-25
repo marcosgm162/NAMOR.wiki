@@ -13,7 +13,7 @@
 
 **Ver filas:** 
 ```
-sacctmgr show User nome_do_usuario --associations
+sacctmgr show User nome_do_usuario --associations -p
 ```
 
 **Exemplo de jobscript para filas regulares**
