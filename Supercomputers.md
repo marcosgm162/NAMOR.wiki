@@ -22,7 +22,7 @@ sacctmgr show User nome_do_usuario --associations -p
 #!/bin/bash
 #SBATCH --nodes=3                      # Numero de Nós
 #SBATCH --ntasks-per-node=24           # Numero de tarefas por Nó
-#SBATCH --ntasks=1                     # Numero total de tarefas MPI (= nodes x ntasks-per-node)
+#SBATCH --ntasks=72                    # Numero total de tarefas MPI (= nodes x ntasks-per-node)
 #SBATCH -p cpu_shared                  # Fila (partition) a ser utilizada
 #SBATCH -J system-DFT                  # Nome do job
 #SBATCH --time=06:00:00		       # Altera o tempo limite (walltime, default = valor maximo da fila)
