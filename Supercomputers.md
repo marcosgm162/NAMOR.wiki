@@ -7,7 +7,8 @@
 [Manual do usuário](https://sdumont.lncc.br/support_manual.php?pg=support#) \
 [VPN Instalacao LINUX](https://github.com/marcosgm162/NAMOR/files/14074202/VPN.Instalacao.LINUX.SD.-.CSRDOC.pdf) \
 [VPN Instalacao WINDOWS](https://github.com/marcosgm162/NAMOR/files/14074206/VPN.Instalacao.WINDOWS.SD.-.CSRDOC.pdf) \
-[VPN Instalacao MAC](https://github.com/marcosgm162/NAMOR/files/14074215/VPN.Instalacao.MAC.SD.-.CSRDOC.pdf)
+[VPN Instalacao MAC](https://github.com/marcosgm162/NAMOR/files/14074215/VPN.Instalacao.MAC.SD.-.CSRDOC.pdf) \
+[Formulário para criação de novo usuário](https://github.com/user-attachments/files/16315840/formulario_sdumont_usuario.docx)
 
 **Dúvidas e solicitações:** helpdesk-sdumont@lncc.br
 
