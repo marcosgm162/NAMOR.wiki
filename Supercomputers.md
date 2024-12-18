@@ -17,41 +17,17 @@
 sacctmgr show User nome_do_usuario --associations -p
 ```
 
-**Exemplo de jobscript para filas regulares**
-
-```bash
-#!/bin/bash
-#SBATCH --nodes=3                      # Numero de Nós
-#SBATCH --ntasks-per-node=24           # Numero de tarefas por Nó
-#SBATCH --ntasks=72                    # Numero total de tarefas MPI (= nodes x ntasks-per-node)
-#SBATCH -p cpu_shared                  # Fila (partition) a ser utilizada
-#SBATCH -J system-DFT                  # Nome do job
-#SBATCH --time=06:00:00		       # Altera o tempo limite (walltime, default = valor maximo da fila)
-
-# paths to executables
-PW="pw.x"
-
-# loading modules
-module load quantum-espresso/7.0_intel
-
-# run DFT calculations
-srun $PW < QE.in > QE.out
-rm ./*.wfc*
-
-```
-
 **Exemplo de jobscript para filas sequana**
 
 ```bash
 #!/bin/bash
 #SBATCH --nodes=2                      # Numero de Nós
 #SBATCH --ntasks-per-node=48           # Numero de tarefas por Nó
-#SBATCH -p sequana_cpu_shared          # Fila (partition) a ser utilizada
+#SBATCH -p sequana_cpu                 # Fila (partition) a ser utilizada
 #SBATCH -J system-DFT                  # Nome do job
 #SBATCH --time=04:00:00		       # Altera o tempo limite (walltime, default = valor maximo da fila)
 
 # loading modules
-module load sequana/current
 module load quantum-espresso/7.1_intel_2020_sequana
 
 # paths to executables
