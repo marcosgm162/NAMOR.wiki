@@ -41,6 +41,21 @@ rm ./*.wfc*
 ```
 
 ***
+# CENAPAD (Lovelace)
+
+**Nome do projeto:** Propriedades eletrônicas, ópticas e estruturais de materiais 2D e heteroestruturas relacionadas (proj755) \
+**Coordenador:** Marcos Menezes \
+**Host:** [cenapad.unicamp.br](cenapad.unicamp.br) (porta 31459)
+
+[Manual do usuário](https://www.cenapad.unicamp.br/portal-do-usuario/guia/) \
+[Formulário para criação de novo usuário](https://www.cenapad.unicamp.br/abertura-de-contas/formularios/)
+
+**Dúvidas e solicitações:** suporte@cenapad.unicamp.br
+
+**Filas e limites:** [Clique aqui](https://www.cenapad.unicamp.br/parque-computacional/equipamentos/dell-lovelace/execucao-jobs.shtml#jobslimites) \
+**Exemplos de jobscript:** [Clique aqui](https://www.cenapad.unicamp.br/parque-computacional/equipamentos/dell-lovelace/execucao-jobs.shtml#jobsexemplos)
+
+***
 
 # Dirac
 
