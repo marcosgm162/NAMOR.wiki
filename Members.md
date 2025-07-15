@@ -9,7 +9,7 @@ Rodrigo B. Capaz ([scholar](https://scholar.google.com.br/citations?user=2HZbMZs
 
 #  **Post-Docs**
 
-Graziâni Candiotto ([scholar](https://scholar.google.com/citations?user=tCX0BbkAAAAJ&hl=pt-BR&oi=ao)) ([CV Lattes](http://lattes.cnpq.br/4362978184352541))
+Leandro Benatto ([scholar](https://scholar.google.com.br/citations?user=v3VZ0oQAAAAJ&hl=pt-BR)) ([CV Lattes](http://lattes.cnpq.br/6623865899586359))
 
 
 # **PhD Students**
@@ -21,4 +21,6 @@ Leonardo Galvão Gonçalves César ([CV Lattes](http://lattes.cnpq.br/1393440516
 
 # **Masters Students**
 
-Rubens Quirino de Moraes Filho ([CV Lattes](http://lattes.cnpq.br/8990669035246458))
+# **Undergrad Students**
+
+Eduardo Soares da Silva Pereira ([CV Lattes](http://lattes.cnpq.br/4384944174462806))
