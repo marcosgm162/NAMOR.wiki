@@ -14,8 +14,6 @@ Rodrigo B. Capaz ([scholar](https://scholar.google.com.br/citations?user=2HZbMZs
 \
 Our group is specicialized in employing theoretical methods and computational simulations to study the physical properties of nanomaterials. Our research includes:
 
-- 2D materials
-
 - Defects
 
 - Energy storage and conversion 
@@ -24,11 +22,11 @@ Our group is specicialized in employing theoretical methods and computational si
 
 - Quantum computation and information
 
+- Quantum materials
+
 - Semiconductors
 
 - Surfaces and interfaces
-
-- Topological materials
 
 \
 In this wiki you will find about our work, including recent publications, thesis and dissertations and useful information. This page will also contain relevant information to our members, such as job scripts and technical details for the supercomputers we use.
