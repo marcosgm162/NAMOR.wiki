@@ -24,22 +24,22 @@ sacctmgr show User nome_do_usuario --associations -p
 
 ```bash
 #!/bin/bash
-#SBATCH --nodes=2                      # Numero de Nós
-#SBATCH --ntasks-per-node=48           # Numero de tarefas por Nó
-#SBATCH -p sequana_cpu                 # Fila (partition) a ser utilizada
-#SBATCH -J system-DFT                  # Nome do job
-#SBATCH --time=04:00:00		       # Altera o tempo limite (walltime, default = valor maximo da fila)
+#SBATCH --nodes=1                       # Numero de Nós
+#SBATCH --ntasks-per-node=192           # Numero de tarefas por Nó
+#SBATCH -p lncc-cpu_amd                 # Fila (partition) a ser utilizada
+#SBATCH -J jobname                      # Nome do job
+#SBATCH --time=06:00:00                 # Altera o tempo limite (walltime, default = valor maximo da fila)
 
-# loading modules
-module load quantum-espresso/7.1_intel_2020_sequana
-
-# paths to executables
+### Executáveis ###
 PW="pw.x"
+MPIRUN="srun"
+export OMP_NUM_THREADS=1
 
-# run DFT calculations
-srun $PW < QE.in > QE.out
-rm ./*.wfc*
+### Configura o ambiente para executar o Espresso ### 
+module load quantum-espresso/6.7_openmpi_4.1
 
+### Rodar cálculos ###
+$MPIRUN $PW < scf.in > scf.out
 
 ```
 
