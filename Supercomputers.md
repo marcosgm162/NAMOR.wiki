@@ -2,9 +2,12 @@
 
 **Nome do projeto:** Simulação computacional de nanoestruturas por meio de cálculos de primeiros princípios (SimNano) \
 **Coordenador:** Marcos Menezes \
-**Host:** [login.sdumont.lncc.br](login.sdumont.lncc.br)
 
-[Manual do usuário](https://sdumont.lncc.br/support_manual.php?pg=support#) \
+OBS: A migração total para o ambiente sdumont2nd se dará a partir de Março de 2026. Não esqueça de transferir seus arquivos do ambiente antigo para o novo. As instruções abaixo já se referem ao novo ambiente.
+
+**Host:** [login.sdumont.lncc.br](login.sdumont2nd.lncc.br)
+
+[Manual do usuário](https://github.com/lncc-sered/manual-sdumont2nd/wiki) \
 [VPN Instalacao LINUX](https://github.com/marcosgm162/NAMOR/files/14074202/VPN.Instalacao.LINUX.SD.-.CSRDOC.pdf) \
 [VPN Instalacao WINDOWS](https://github.com/marcosgm162/NAMOR/files/14074206/VPN.Instalacao.WINDOWS.SD.-.CSRDOC.pdf) \
 [VPN Instalacao MAC](https://github.com/marcosgm162/NAMOR/files/14074215/VPN.Instalacao.MAC.SD.-.CSRDOC.pdf) \
