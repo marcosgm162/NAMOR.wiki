@@ -20,7 +20,7 @@
 sacctmgr show User nome_do_usuario --associations -p
 ```
 
-**Exemplo de jobscript para filas sequana**
+**Exemplo de jobscript para filas sdumont2nd**
 
 ```bash
 #!/bin/bash
