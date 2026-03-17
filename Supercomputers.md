@@ -73,7 +73,7 @@ $MPIRUN $PW < scf.in > scf.out
 
 ```bash
 #!/bin/bash
-#SBATCH --partition=normal           # Fila a ser usada
+#SBATCH --partition=small           # Fila a ser usada
 #SBATCH --nodes=1                    # Número de nós
 #SBATCH --ntasks-per-node=64         # Número de tarefas por nó
 #SBATCH --time=06:00:00              # Altera o tempo limite (walltime, default = valor maximo da fila)
@@ -88,7 +88,7 @@ echo -e "\n## Job iniciado em $(date +'%d-%m-%Y as %T') #####################\n"
 echo -e "\n## Node de execucao do job: $(hostname -s) \n"
 
 # Modulos
-module load quantum-espresso-6.7-gcc-9.3.0-ej2bsbd
+module load quantum-espresso/7.2
 
 # Caminhos para software
 PW="pw.x"
