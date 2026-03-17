@@ -65,7 +65,7 @@ $MPIRUN $PW < scf.in > scf.out
 **Coordenador:** Marcos Menezes \
 **Host:** 146.164.36.47
 
-[Manual do usuário](https://github.com/marcosgm162/NAMOR/files/14112592/dirac_user_guide.pdf)
+[Manual do usuário](https://github.com/marcosgm162/NAMOR/files/14112592/dirac_user_guide.pdf) \
 [Novas filas](https://github.com/user-attachments/files/26057487/Filas_Dirac.pdf)
 
 **Dúvidas e solicitações:** amartins@colaborador.inmetro.gov.br
