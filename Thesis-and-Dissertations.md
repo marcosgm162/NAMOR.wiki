@@ -17,8 +17,7 @@
 
 # **Masters Dissertations**
 
-* [Estudo de Doadores Isolados em Poços Quânticos Estreitos](https://github.com/user-attachments/files/29061211/Dissertacao.-.Rubens.pdf)
-- Rubens Quirino de Moraes Filho (2024)
+* [Estudo de Doadores Isolados em Poços Quânticos Estreitos](https://github.com/user-attachments/files/29061211/Dissertacao.-.Rubens.pdf) - Rubens Quirino de Moraes Filho (2024)
 
 * [Topological Properties of BiSbSe(3-x)Te(x) alloys: Insights from first-principles calculations](https://github.com/marcosgm162/NAMOR/files/14067963/Dissertacao_LeonardoCesar.pdf) - Leonardo Galvão Gonçalves César (2023)
 
