@@ -9,7 +9,7 @@ Rodrigo B. Capaz ([scholar](https://scholar.google.com.br/citations?user=2HZbMZs
 
 #  **Post-Docs**
 
-Pablo Oliveira ([scholar]()) ([CV Lattes]())
+Pablo Oliveira ([scholar](https://scholar.google.com.br/citations?user=c8DMFAkAAAAJ&hl=pt-BR)) ([CV Lattes](http://lattes.cnpq.br/3506724861679228))
 
 
 # **PhD Students**
