@@ -1,10 +1,8 @@
 <img src="https://github.com/marcosgm162/NAMOR/assets/96746184/948e01d4-b4ba-4d5d-bb1c-040ebb9c84b2" width="350">
 
-\
 
-<img width="600" alt="320dd712-0a2b-457d-a3aa-4e8e63d58e67" src="https://github.com/user-attachments/assets/4c9c3b3e-c735-41fc-a384-23739af40be5" />
+<img width="500" alt="320dd712-0a2b-457d-a3aa-4e8e63d58e67" src="https://github.com/user-attachments/assets/4c9c3b3e-c735-41fc-a384-23739af40be5" />
 
-\
 
 Welcome to the **NAMOR - Nanoscience Modeling in Rio** - wiki!
 
