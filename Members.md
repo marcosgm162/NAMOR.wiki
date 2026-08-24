@@ -22,5 +22,7 @@ Leonardo Galvão Gonçalves César ([CV Lattes](http://lattes.cnpq.br/1393440516
 # **Undergrad Students**
 
 Leticia dos Santos
+
 Filipe Vieira
+
 Mateus Barros
