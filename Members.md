@@ -14,11 +14,13 @@ Pablo Oliveira ([scholar](https://scholar.google.com.br/citations?user=c8DMFAkAA
 
 # **PhD Students**
 
-Fernanda Ribeiro Silva ([CV Lattes](http://lattes.cnpq.br/8819310348223334))
-
 Leonardo Galvão Gonçalves César ([CV Lattes](http://lattes.cnpq.br/1393440516700959))
 
 
 # **Masters Students**
 
 # **Undergrad Students**
+
+Leticia dos Santos
+Filipe Vieira
+Mateus Barros
