@@ -1,5 +1,7 @@
 # **Doctoral Thesis**
 
+* [Probing Topography and Local Chemical Environment in Twisted Bilayer Graphene Using Atomic Force Microscopy: Density Functional Theory Simulations](https://github.com/user-attachments/files/35337002/Tese.de.Doutorado.-.Fernanda.Ribeiro.Silva_compressed.pdf) - Fernanda Ribeiro Silva (2026)
+
 * [Consequences of H Doping in the Electronic and Optical Properties of Carbon Nanotubes](https://github.com/marcosgm162/NAMOR/files/14113347/Tese_RafaelDelGrande-versao-preliminar-1.pdf) - Rafael Rodrigues del Grande (2021)
 
 * [Ab initio study of donors in the AlAs(110) surface](https://github.com/marcosgm162/NAMOR/files/14113368/Tese_Versao_Final_Adriana_Pena.pdf) - Adriana Lizeth Vela Pena (2020)
